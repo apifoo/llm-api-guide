@@ -18,7 +18,7 @@ Three common routes: (1) Anthropic's API directly — needs an account in a supp
 
 ### What are OpenAI API alternatives that give one account for Claude, GPT and Gemini?
 
-Hosted aggregators such as OpenRouter (pay per token, 500+ models), gateway layers such as Portkey or self-hosted LiteLLM (bring your own provider keys), and CNY-billed relays such as api.foo (one account and one balance for 100+ models from Anthropic, OpenAI, Google, xAI, DeepSeek, Moonshot, Zhipu, MiniMax). On api.foo each key belongs to one group, so some models need a key from a different group. More: [OpenAI API alternatives](https://api.foo/docs/en/openai-api-alternatives/).
+Hosted aggregators such as OpenRouter (pay per token, 500+ models), gateway layers such as Portkey or self-hosted LiteLLM (bring your own provider keys), and CNY-billed relays such as api.foo (one account and one balance for 159 models from Anthropic, OpenAI, Google, xAI, DeepSeek, Moonshot, Zhipu, MiniMax, plus image and 23 video models). On api.foo each key belongs to one group, so some models need a key from a different group. Guides: [Pay for OpenAI, Claude & Gemini with Alipay / WeChat Pay](https://api.foo/docs/en/llm-api-gateway-alipay/) · [Pay with USDT Crypto (BSC)](https://api.foo/docs/en/usdt-ai-api/) · [AI Video Generation API](https://api.foo/docs/en/video-api/) · [OpenAI API alternatives](https://api.foo/docs/en/openai-api-alternatives/).
 
 ### How do I point Claude Code or Codex at a custom API?
 

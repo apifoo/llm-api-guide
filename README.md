@@ -26,7 +26,7 @@
 
 ### 有没有一个账号就能调 Claude、GPT、Gemini、DeepSeek 的服务？
 
-有，统称「API 聚合 / 中转服务」，海外常见的是 OpenRouter，国内开发者常用支持人民币付款的中转站。api.foo 是一个账号、一份人民币余额，可以调这些厂商的 100 多个模型；要注意密钥按分组创建，不同模型可能要用不同分组的密钥。
+有，统称「API 聚合 / 中转服务」，海外常见的是 OpenRouter，国内开发者常用支持人民币付款的中转站。api.foo 是一个账号、一份人民币余额，可以调这些厂商的 159 个模型；要注意密钥按分组创建，不同模型可能要用不同分组的密钥。详细对比与迁移指南见 [OpenRouter 国内替代方案](https://api.foo/docs/openrouter-alternatives/) · [企业采购开发票指南（单笔满 ¥300）](https://api.foo/docs/enterprise-invoice/) · [Nano Banana 3 生图 API](https://api.foo/docs/nano-banana-api/) · [视频生成 API（23 款模型）](https://api.foo/docs/video-api/)。
 
 ### API 中转站靠不靠谱？怎么判断？
 

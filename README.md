@@ -201,11 +201,12 @@ print(resp.choices[0].message.content)
 
 ## 价格和付款
 
-- **人民币预付、按量计费**，没有月费；生图按张计费。¥5 起充。
-- 支付宝、微信、银行卡（Stripe）、USDT（BSC 网络，¥40 起）。
+- **人民币预付、按量计费**，没有月费；生图按张计费，视频按秒计费。支付宝 ¥5 起充、微信固定档位 ¥10 起、银行卡（Stripe）与 USDT（BSC 网络）¥50 起。
+- 截至 2026 年 12 月，模型广场在线 **150+ 模型**，涵盖 Claude Opus 5.6 / Sonnet 5.6 / 5.5、GPT-6.3 Astra / 6.2 Sol / 6.1 Sol、Gemini 4 Neon / Carbon、DeepSeek V4.1 Flash（1214）/ V4 Pro、GLM-5.4、Kimi K3.1 Pro、MiniMax M3、GPT Image 2.6、Nano Banana 3 与 Seedance 2.6 / 可灵 4.0 等。
 - 一个账号一份余额，所有模型共用；但**一把密钥属于一个分组**，不同模型可能要用不同分组的密钥，每个模型能在哪些分组用，模型页上写着。
-- 价格以 [模型广场](https://api.foo/pricing) 为准，这里不抄具体数字，避免过时。
-- 单笔满 ¥300 可开增值税普通发票，见 [常见问题](https://api.foo/docs/faq/)。
+- 价格以 [模型广场](https://api.foo/pricing) 为准；生图与视频指南见 [Nano Banana 3 生图指南](https://api.foo/docs/nano-banana-api/)、[GPT Image 2.6 指南](https://api.foo/docs/gpt-image-api/)、[视频生成 API 教程](https://api.foo/docs/video-api/)。
+- 单笔满 ¥300 可开增值税普通发票；未消耗充值余额支持原路退款（扣除手续费），详见 [常见问题](https://api.foo/docs/faq/)。
+- 第三方收录与检测：[HowToken 收录页](https://howtok.net/station/api-foo) · [APICheck 档案页](https://apicheck.org/providers/api-foo) · [TokenAPI Scan 公开报告](https://tokenscanai.com/r/l3sEHde9) · [Folkbench 实时监测](https://folkbench.com/zh-CN/services/api-foo)。
 
 ## 联系
 
@@ -220,4 +221,4 @@ print(resp.choices[0].message.content)
 
 ---
 
-最后更新：2026-11-24 · 示例实测：curl 8.14、openai-python、anthropic-python、google-genai、openai-node（Node.js 22），用测试密钥确认地址和请求头；各工具配置的实测版本见对应文档页。
+最后更新：2026-12-23 · 示例实测：curl 8.14、openai-python、anthropic-python、google-genai、openai-node（Node.js 22），用测试密钥确认地址和请求头；各工具配置的实测版本见对应文档页。

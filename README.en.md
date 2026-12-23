@@ -127,10 +127,12 @@ Top up a small amount first, run your usual task, and compare the usage log with
 
 ## Pricing & payment
 
-- Prepaid in CNY, pay as you go, no subscription; images are billed per image. From ¥5.
-- Alipay, WeChat Pay, card (Stripe), USDT (BSC, from ¥40).
+- Prepaid in CNY, pay as you go, no subscription; images are billed per image and video models per second. Alipay from ¥5, WeChat Pay fixed tiers from ¥10, card (Stripe) and USDT (BSC) from ¥50.
+- Over 150 active models as of December 2026, including Claude Opus 5.6 / Sonnet 5.6 / 5.5, GPT-6.3 Astra / 6.2 Sol / 6.1 Sol, Gemini 4 Neon / Carbon, DeepSeek V4.1 Flash (1214) / V4 Pro, GLM-5.4, Kimi K3.1 Pro, MiniMax M3, GPT Image 2.6, Nano Banana 3 and Seedance 2.6 / Kling 4.0.
 - One balance for all models, but **each API key belongs to one group**; some models need a key from a different group — each model page lists its groups.
-- See the [model list](https://api.foo/pricing) for current prices.
+- Chinese VAT invoices are available for single top-ups of ¥300 or more; unused top-up balances can be refunded minus payment fees — see [FAQ](https://api.foo/docs/en/faq/).
+- Live prices: [model list](https://api.foo/pricing) · Image guides: [Nano Banana 3 API](https://api.foo/docs/en/nano-banana-api/) · [GPT Image 2 / 2.5 / 2.6 API](https://api.foo/docs/en/gpt-image-2-api/).
+- Third-party records: [HowToken](https://howtok.net/station/api-foo) · [APICheck](https://apicheck.org/providers/api-foo) · [TokenAPI Scan](https://tokenscanai.com/r/l3sEHde9) · [Folkbench](https://folkbench.com/zh-CN/services/api-foo).
 
 ## Contact
 
@@ -142,4 +144,4 @@ support@api.foo · Telegram [t.me/api_foo](https://t.me/api_foo) · QQ group 639
 
 ---
 
-Last updated 2026-11-24 · Examples checked with curl 8.14, openai-python, anthropic-python, google-genai and openai-node (Node.js 22) against the live endpoints using a test key.
+Last updated 2026-12-23 · Examples checked with curl 8.14, openai-python, anthropic-python, google-genai and openai-node (Node.js 22) against the live endpoints using a test key.
